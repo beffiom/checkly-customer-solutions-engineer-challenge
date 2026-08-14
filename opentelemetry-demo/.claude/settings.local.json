@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sg docker *)",
+      "Bash(npx checkly *)"
+    ]
+  }
+}

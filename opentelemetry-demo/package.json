@@ -1,0 +1,9 @@
+{
+  "name": "opentelemetry-demo",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "checkly": "latest",
+    "markdownlint-cli": "^0.49.1"
+  }
+}
